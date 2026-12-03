@@ -37,8 +37,8 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EnesOZR&show_icons=true&hide_border=true&hide_rank=true&bg_color=0d1117&title_color=bc8cff&icon_color=58a6ff&text_color=c9d1d9&locale=tr" alt="GitHub istatistikleri" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnesOZR&layout=compact&hide_border=true&bg_color=0d1117&title_color=bc8cff&text_color=c9d1d9&locale=tr" alt="En çok kullanılan diller" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EnesOZR&theme=github_dark" alt="GitHub istatistikleri" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EnesOZR&theme=github_dark" alt="En çok kullanılan diller" />
 </p>
 
 <br />
@@ -46,5 +46,5 @@
 ## Katkı Grafiği
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=EnesOZR&bg_color=0d1117&color=8b949e&title_color=bc8cff&line=58a6ff&point=bc8cff&area=true&area_color=58a6ff&hide_border=true&radius=8&custom_title=Son%2031%20G%C3%BCn%C3%BCn%20Katk%C4%B1lar%C4%B1" alt="Katkı grafiği" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EnesOZR&theme=github_dark" alt="Katkı grafiği" />
 </p>

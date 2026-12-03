@@ -41,10 +41,10 @@
       .tw{animation:tw 3s ease-in-out infinite}
       @keyframes tw{0%,100%{opacity:.1}50%{opacity:.8}}
 
-      .type{animation:type 7s steps(24) infinite}
-      @keyframes type{0%{width:0}45%,85%{width:330px}100%{width:0}}
-      .cursor{animation:move 7s steps(24) infinite}
-      @keyframes move{0%{transform:translateX(0)}45%,85%{transform:translateX(304px)}100%{transform:translateX(0)}}
+      .type{animation:type 7s steps(21) infinite}
+      @keyframes type{0%{width:0}45%,85%{width:292px}100%{width:0}}
+      .cursor{animation:move 7s steps(21) infinite}
+      @keyframes move{0%{transform:translateX(0)}45%,85%{transform:translateX(266px)}100%{transform:translateX(0)}}
       .blink{animation:blink 1s step-end infinite}
       @keyframes blink{50%{opacity:0}}
     </style>
@@ -97,7 +97,7 @@
 
     <text x="90" y="220" class="code"><tspan class="p">$</tspan></text>
     <g clip-path="url(#typing)">
-      <text x="118" y="220" class="code">echo <tspan class="s">"Merhaba, ben Enes"</tspan></text>
+      <text x="118" y="220" class="code">echo <tspan class="s">"Merhaba, dünya"</tspan></text>
     </g>
     <g class="cursor"><rect class="blink" x="120" y="200" width="12" height="26" fill="#bc8cff" opacity="0.9"/></g>
   </g>
