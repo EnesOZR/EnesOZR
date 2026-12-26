@@ -4,8 +4,6 @@
 
 <br />
 
-<a href="https://www.youtube.com/@Enes-Ozer"><img src="https://img.shields.io/badge/YouTube%20Kanal%C4%B1m-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Kanalım" /></a>
-
 </div>
 
 <br />
